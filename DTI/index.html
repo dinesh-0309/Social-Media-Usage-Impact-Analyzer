@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SocialAnalyzer — India</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <div class="brand-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+      </svg>
+    </div>
+    <span class="brand-text"><strong>Social</strong>Analyzer</span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+    <li><a href="#analysis" class="nav-link" data-section="analysis">Analysis</a></li>
+    <li><a href="#brain" class="nav-link" data-section="brain">Brain Impact</a></li>
+    <li><a href="#interaction" class="nav-link" data-section="interaction">User Interaction</a></li>
+    <li><a href="#crime" class="nav-link" data-section="crime">Crime Dashboard</a></li>
+    <li><a href="#solutions" class="nav-link" data-section="solutions">Solutions</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <span class="theme-icon sun">☀</span>
+      <span class="theme-icon moon">☽</span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══ HOME ═══ -->
+<section class="section" id="home">
+  <div class="hero-bg">
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      India Data Report 2024
+    </div>
+    <h1 class="hero-title">
+      <span class="line1">Social Media</span>
+      <span class="line2">
+        <em class="grad-usage">Usage</em>
+        <span class="amp">&amp;</span>
+        <em class="grad-impact">Impact</em>
+        <span class="plain"> Analyzer</span>
+      </span>
+    </h1>
+    <p class="hero-sub">Understand how social media affects your health and society. Explore deep data insights, analyze your personal risk, and discover actionable solutions.</p>
+    <div class="hero-ctas">
+      <a href="#analysis" class="btn btn-primary">Start Analysis →</a>
+      <a href="#interaction" class="btn btn-ghost">Check My Risk</a>
+    </div>
+    <div class="hero-cards">
+      <div class="hero-card">
+        <div class="hc-icon">📊</div>
+        <div class="hc-label">Usage Trends</div>
+      </div>
+      <div class="hero-card">
+        <div class="hc-icon">🧠</div>
+        <div class="hc-label">Brain Impact</div>
+      </div>
+      <div class="hero-card">
+        <div class="hc-icon">🛡</div>
+        <div class="hc-label">Crime Dashboard</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ANALYSIS ═══ -->
+<section class="section" id="analysis">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2 class="section-title">Usage Analysis Dashboard</h2>
+      <p class="section-sub">Power BI-style insights into social media adoption across India — 2024.</p>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="kpi-grid kpi-grid-4">
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon-wrap" style="--kc:#c026d3">📸</div>
+        <div class="kpi-body">
+          <div class="kpi-label">Instagram Users</div>
+          <div class="kpi-value">514M</div>
+          <div class="kpi-delta positive">+8.2% vs last year</div>
+          <div class="kpi-mini-bar"><div class="kpi-mini-fill" style="width:82%;background:#c026d3"></div></div>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon-wrap" style="--kc:#ca8a04">👻</div>
+        <div class="kpi-body">
+          <div class="kpi-label">Snapchat Users</div>
+          <div class="kpi-value">200M</div>
+          <div class="kpi-delta positive">+5.1% vs last year</div>
+          <div class="kpi-mini-bar"><div class="kpi-mini-fill" style="width:32%;background:#ca8a04"></div></div>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon-wrap" style="--kc:#2563eb">📘</div>
+        <div class="kpi-body">
+          <div class="kpi-label">Facebook Users</div>
+          <div class="kpi-value">329M</div>
+          <div class="kpi-delta warning">+1.4% vs last year</div>
+          <div class="kpi-mini-bar"><div class="kpi-mini-fill" style="width:53%;background:#2563eb"></div></div>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon-wrap" style="--kc:#10b981">🔗</div>
+        <div class="kpi-body">
+          <div class="kpi-label">Common Users (All 3)</div>
+          <div class="kpi-value">118M</div>
+          <div class="kpi-delta neutral">Use all 3 platforms</div>
+          <div class="kpi-mini-bar"><div class="kpi-mini-fill" style="width:19%;background:#10b981"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Charts Row -->
+    <div class="charts-grid">
+      <div class="chart-card glass-card">
+        <h3 class="chart-title">📱 Usage Share by Platform</h3>
+        <div class="chart-wrap"><canvas id="pieChart"></canvas></div>
+      </div>
+      <div class="chart-card glass-card">
+        <h3 class="chart-title">👤 Age-wise Users (Millions)</h3>
+        <div class="chart-wrap"><canvas id="barChart"></canvas></div>
+      </div>
+      <div class="chart-card glass-card wide">
+        <h3 class="chart-title">📈 User Growth Trends 2019–2024 (Millions)</h3>
+        <div class="chart-wrap"><canvas id="lineChart"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Comparison Panel -->
+    <div class="comparison-panel glass-card">
+      <div class="comp-panel-header">
+        <h3 class="chart-title" style="margin:0">🔀 Cross-Platform User Comparison</h3>
+        <span class="comp-badge">Overlap Analysis · India 2024</span>
+      </div>
+      <div class="comp-body">
+
+        <!-- Left: overlap bars -->
+        <div class="comp-block">
+          <div class="comp-block-title">Common Users Across Platforms</div>
+          <div class="comp-rows">
+            <div class="comp-row">
+              <span class="comp-label">
+                <span class="comp-dot" style="background:#c026d3"></span>
+                Instagram ∩ Snapchat
+              </span>
+              <div class="comp-bar-wrap">
+                <div class="comp-bar" style="width:52%;background:linear-gradient(90deg,#c026d3,#ca8a04)"></div>
+              </div>
+              <span class="comp-val">156M</span>
+            </div>
+            <div class="comp-row">
+              <span class="comp-label">
+                <span class="comp-dot" style="background:#c026d3"></span>
+                Instagram ∩ Facebook
+              </span>
+              <div class="comp-bar-wrap">
+                <div class="comp-bar" style="width:68%;background:linear-gradient(90deg,#c026d3,#2563eb)"></div>
+              </div>
+              <span class="comp-val">210M</span>
+            </div>
+            <div class="comp-row">
+              <span class="comp-label">
+                <span class="comp-dot" style="background:#ca8a04"></span>
+                Snapchat ∩ Facebook
+              </span>
+              <div class="comp-bar-wrap">
+                <div class="comp-bar" style="width:28%;background:linear-gradient(90deg,#ca8a04,#2563eb)"></div>
+              </div>
+              <span class="comp-val">88M</span>
+            </div>
+            <div class="comp-row">
+              <span class="comp-label">
+                <span class="comp-dot" style="background:#10b981"></span>
+                All Three Platforms
+              </span>
+              <div class="comp-bar-wrap">
+                <div class="comp-bar" style="width:19%;background:linear-gradient(90deg,#10b981,#22d3ee)"></div>
+              </div>
+              <span class="comp-val">118M</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: multi-app bar chart -->
+        <div class="comp-block">
+          <div class="comp-block-title">Users on Multiple Apps (Instagram + Snapchat + Facebook)</div>
+          <div class="comp-chart-wrap"><canvas id="multiAppChart"></canvas></div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ BRAIN IMPACT ═══ -->
+<section class="section" id="brain">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2 class="section-title">Neurological Impact</h2>
+      <p class="section-sub">How constant digital connectivity literally rewires our neural pathways and affects mental well-being.</p>
+      <div class="disclaimer-badge">⚠ Information only — not medical advice</div>
+    </div>
+    <div class="brain-grid">
+      <div class="brain-card glass-card" data-color="orange">
+        <div class="brain-icon-wrap" style="--ic:#f97316">🎯</div>
+        <h3>Reduced Focus</h3>
+        <p>Social media reduces attention span by an average of 40%. The constant context-switching degrades deep work capabilities and shortens concentration windows.</p>
+        <div class="brain-stat">40% attention reduction</div>
+      </div>
+      <div class="brain-card glass-card" data-color="blue">
+        <div class="brain-icon-wrap" style="--ic:#6366f1">🌙</div>
+        <h3>Sleep Disturbance</h3>
+        <p>Blue light exposure before bed suppresses melatonin production, delaying sleep onset and reducing REM cycle quality leading to chronic fatigue.</p>
+        <div class="brain-stat">1.5h sleep debt avg</div>
+      </div>
+      <div class="brain-card glass-card" data-color="red">
+        <div class="brain-icon-wrap" style="--ic:#ef4444">🧠</div>
+        <h3>Memory Issues</h3>
+        <p>Digital amnesia occurs when we rely on devices to store information. High social media usage correlates with poorer working memory performance.</p>
+        <div class="brain-stat">32% recall decrease</div>
+      </div>
+      <div class="brain-card glass-card" data-color="pink">
+        <div class="brain-icon-wrap" style="--ic:#ec4899">😟</div>
+        <h3>Anxiety &amp; Depression</h3>
+        <p>Constant comparison on social platforms triggers anxiety loops. Dopamine-driven scrolling creates addictive cycles that worsen mood long-term.</p>
+        <div class="brain-stat">2.6× depression risk</div>
+      </div>
+      <div class="brain-card glass-card" data-color="yellow">
+        <div class="brain-icon-wrap" style="--ic:#eab308">⚡</div>
+        <h3>Dopamine Hijacking</h3>
+        <p>Notification systems exploit reward pathways, creating compulsive checking behaviors. This depletes willpower reserves needed for productive tasks.</p>
+        <div class="brain-stat">80+ checks/day avg</div>
+      </div>
+      <div class="brain-card glass-card" data-color="purple">
+        <div class="brain-icon-wrap" style="--ic:#a855f7">🔒</div>
+        <h3>Privacy Anxiety</h3>
+        <p>Constant awareness of data tracking and public exposure creates background stress. Fear of missing out (FOMO) exacerbates psychological burden.</p>
+        <div class="brain-stat">67% report FOMO</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ USER INTERACTION ═══ -->
+<section class="section" id="interaction">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2 class="section-title">Personal Risk Calculator</h2>
+      <p class="section-sub">Adjust the metrics below to see how your digital habits affect your overall risk profile in real-time.</p>
+    </div>
+    <div class="risk-layout">
+      <!-- Left: Form -->
+      <div class="risk-form glass-card">
+        <div class="form-block">
+          <h3 class="form-section-title">General Habits</h3>
+          <div class="form-row">
+            <label>Total Screen Time (hours) <span class="val-badge" id="screenVal">6h</span></label>
+            <input type="range" id="screenTime" min="0" max="16" value="6" class="range-slider" />
+          </div>
+          <div class="form-row">
+            <label>Sleep Duration (hours) <span class="val-badge" id="sleepVal">7h</span></label>
+            <input type="range" id="sleepHours" min="3" max="12" value="7" class="range-slider" />
+          </div>
+          <div class="form-row">
+            <label>Current Mood</label>
+            <select id="moodSelect" class="styled-select">
+              <option value="great">Great 😊</option>
+              <option value="good">Good 🙂</option>
+              <option value="neutral" selected>Neutral 😐</option>
+              <option value="bad">Low 😔</option>
+              <option value="terrible">Terrible 😞</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-block">
+          <h3 class="form-section-title">App Usage (hours/day)</h3>
+          <div class="form-row">
+            <label>Instagram <span class="val-badge" id="instaVal">2h</span></label>
+            <input type="range" id="instaUsage" min="0" max="8" value="2" class="range-slider" />
+          </div>
+          <div class="form-row">
+            <label>Snapchat <span class="val-badge" id="snapVal">1h</span></label>
+            <input type="range" id="snapUsage" min="0" max="8" value="1" class="range-slider" />
+          </div>
+          <div class="form-row">
+            <label>Facebook <span class="val-badge" id="fbVal">1h</span></label>
+            <input type="range" id="fbUsage" min="0" max="8" value="1" class="range-slider" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Result -->
+      <div class="risk-result glass-card">
+        <h3 class="form-section-title center">Risk Assessment</h3>
+        <div class="gauge-wrap">
+          <canvas id="gaugeChart" width="220" height="220"></canvas>
+          <div class="gauge-overlay">
+            <div class="gauge-score" id="riskScore">65</div>
+            <div class="gauge-denom">/ 100</div>
+          </div>
+        </div>
+        <div class="risk-badge" id="riskBadge">MEDIUM RISK</div>
+        <p class="risk-advice" id="riskAdvice">Consider reducing screen time by 1–2 hours. Take regular breaks every 45 minutes.</p>
+        <div class="risk-bar-wrap">
+          <div class="risk-bar-label">
+            <span>Low</span><span>Medium</span><span>High</span>
+          </div>
+          <div class="risk-bar-track">
+            <div class="risk-bar-fill" id="riskBar" style="width:65%"></div>
+          </div>
+        </div>
+        <div class="risk-tips" id="riskTips"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CRIME DASHBOARD ═══ -->
+<section class="section" id="crime">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2 class="section-title">Cybercrime Correlation</h2>
+      <p class="section-sub">Rising social media adoption parallels the growth of digital crimes in India.</p>
+      <div class="disclaimer-badge warn">⚠ Data shown for awareness purposes only</div>
+    </div>
+    <div class="crime-kpis">
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon">📁</div>
+        <div class="kpi-body">
+          <div class="kpi-label">Total Cases (2023)</div>
+          <div class="kpi-value red">76,491</div>
+          <div class="kpi-delta warning">+16% from previous year</div>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon">💳</div>
+        <div class="kpi-body">
+          <div class="kpi-label">Most Common Crime</div>
+          <div class="kpi-value">Financial Fraud</div>
+          <div class="kpi-delta neutral">Accounts for 45% of all cases</div>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon">✅</div>
+        <div class="kpi-body">
+          <div class="kpi-label">Resolution Rate</div>
+          <div class="kpi-value">32%</div>
+          <div class="kpi-delta positive">Improving year over year</div>
+        </div>
+      </div>
+    </div>
+    <div class="charts-grid">
+      <div class="chart-card glass-card">
+        <h3 class="chart-title">📊 Reported Cybercrime Cases</h3>
+        <div class="chart-wrap"><canvas id="crimeBarChart"></canvas></div>
+      </div>
+      <div class="chart-card glass-card">
+        <h3 class="chart-title">🔍 Breakdown by Crime Type</h3>
+        <div class="chart-wrap"><canvas id="crimePieChart"></canvas></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SOLUTIONS ═══ -->
+<section class="section" id="solutions">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2 class="section-title">Actionable Solutions</h2>
+      <p class="section-sub">Proven strategies to reclaim your focus, protect your mental health, and use technology intentionally.</p>
+    </div>
+    <div class="solutions-grid">
+      <div class="sol-card glass-card">
+        <div class="sol-icon" style="--ic:#6366f1">⏰</div>
+        <h3>Reduce Screen Time</h3>
+        <p>Set OS-level app limits. Use grayscale mode to make your phone less visually stimulating and reduce compulsive checking.</p>
+        <button class="sol-btn" onclick="showDetox('screen')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card">
+        <div class="sol-icon" style="--ic:#6366f1">🌙</div>
+        <h3>Improve Sleep Cycle</h3>
+        <p>Enforce a 'no screens 1 hour before bed' rule. Invest in blue-light blocking glasses to protect melatonin production.</p>
+        <button class="sol-btn" onclick="showDetox('sleep')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card">
+        <div class="sol-icon" style="--ic:#10b981">📵</div>
+        <h3>Digital Detox Plan</h3>
+        <p>Implement a 24-hour offline day weekly. Batch-process your notifications at set times rather than reacting instantly.</p>
+        <button class="sol-btn" onclick="showDetox('detox')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card">
+        <div class="sol-icon" style="--ic:#f97316">✨</div>
+        <h3>Mindful Usage</h3>
+        <p>Curate your feed ruthlessly. Unfollow accounts that trigger anxiety or comparison. Follow creators who educate and inspire.</p>
+        <button class="sol-btn" onclick="showDetox('mindful')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card">
+        <div class="sol-icon" style="--ic:#f97316">🏃</div>
+        <h3>Physical Activity</h3>
+        <p>Replace 30 minutes of infinite scrolling with light exercise or outdoor walking. Movement boosts mood better than social media.</p>
+        <button class="sol-btn" onclick="showDetox('activity')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card">
+        <div class="sol-icon" style="--ic:#ec4899">🤝</div>
+        <h3>Real Connections</h3>
+        <p>Prioritize face-to-face meetings over digital catch-ups. Leave your phone in another room during meals and conversations.</p>
+        <button class="sol-btn" onclick="showDetox('connect')">Get Plan →</button>
+      </div>
+    </div>
+
+    <!-- ── Cybercrime Reduction Solutions ── -->
+    <div class="crime-sol-header">
+      <div class="crime-sol-title-wrap">
+        <span class="crime-sol-icon">🚨</span>
+        <div>
+          <h3 class="crime-sol-title">Cybercrime Reduction Strategies</h3>
+          <p class="crime-sol-sub">Targeted actions to combat financial fraud, hacking, identity theft, cyberbullying and more.</p>
+        </div>
+      </div>
+      <span class="comp-badge" style="color:var(--red);border-color:rgba(239,68,68,0.35);background:rgba(239,68,68,0.1)">For Individuals &amp; Society</span>
+    </div>
+    <div class="solutions-grid crime-sol-grid">
+      <div class="sol-card glass-card crime-sol-card">
+        <div class="sol-icon" style="--ic:#b91c1c">💳</div>
+        <h3>Prevent Financial Fraud</h3>
+        <p>Never share OTPs, CVVs, or banking credentials over social media DMs. Enable two-factor authentication on all financial accounts.</p>
+        <button class="sol-btn crime-sol-btn" onclick="showCrimePlan('fraud')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card crime-sol-card">
+        <div class="sol-icon" style="--ic:#a855f7">🛡️</div>
+        <h3>Stop Hacking Attempts</h3>
+        <p>Use strong unique passwords per platform. Regularly audit third-party app permissions linked to your social accounts.</p>
+        <button class="sol-btn crime-sol-btn" onclick="showCrimePlan('hacking')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card crime-sol-card">
+        <div class="sol-icon" style="--ic:#ec4899">🪪</div>
+        <h3>Guard Identity Theft</h3>
+        <p>Limit personal info on public profiles. Avoid posting your location, phone number, or ID documents on any social platform.</p>
+        <button class="sol-btn crime-sol-btn" onclick="showCrimePlan('identity')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card crime-sol-card">
+        <div class="sol-icon" style="--ic:#22d3ee">🤺</div>
+        <h3>Combat Cyberbullying</h3>
+        <p>Use platform reporting tools immediately. Document evidence before blocking. Reach out to a trusted adult or helpline.</p>
+        <button class="sol-btn crime-sol-btn" onclick="showCrimePlan('bullying')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card crime-sol-card">
+        <div class="sol-icon" style="--ic:#f97316">🔐</div>
+        <h3>Strengthen Privacy Settings</h3>
+        <p>Set all social accounts to private. Review and revoke app permissions quarterly. Use a VPN on public Wi-Fi networks.</p>
+        <button class="sol-btn crime-sol-btn" onclick="showCrimePlan('privacy')">Get Plan →</button>
+      </div>
+      <div class="sol-card glass-card crime-sol-card">
+        <div class="sol-icon" style="--ic:#10b981">📢</div>
+        <h3>Report &amp; Raise Awareness</h3>
+        <p>Report cybercrimes at cybercrime.gov.in. Educate family members about online scams. Share verified safety tips in your community.</p>
+        <button class="sol-btn crime-sol-btn" onclick="showCrimePlan('report')">Get Plan →</button>
+      </div>
+    </div>
+
+    <!-- Detox Modal -->
+    <div class="detox-modal" id="detoxModal">
+      <div class="detox-content glass-card">
+        <button class="detox-close" onclick="closeDetox()">✕</button>
+        <h3 id="detoxTitle">Your Personalized Plan</h3>
+        <div id="detoxBody"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="nav-brand">
+      <div class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+      <span class="brand-text"><strong>Social</strong>Analyzer</span>
+    </div>
+    <p>India Social Media Usage & Impact Analyzer · Data for awareness purposes only · © 2024</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
